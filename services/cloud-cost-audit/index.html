@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M0VGDXYHHJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-M0VGDXYHHJ');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud & Kubernetes Cost Audit (FinOps) · Techomi Forge</title>
+  <meta name="description"
+    content="One-week FinOps audit of your AWS and Kubernetes (EKS) spend: rightsizing, Savings Plans, Spot, Graviton, storage, network and observability costs. A savings register in euros, with the Terraform changes. Remote across Europe.">
+  <link rel="canonical" href="https://techomi-forge.com/services/cloud-cost-audit/">
+  <link rel="icon" href="/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cloud & Kubernetes Cost Audit · Techomi Forge">
+  <meta property="og:description" content="Cut your AWS and Kubernetes bill without slowing your teams down. 1 week, fixed fee, savings sized in euros.">
+  <meta property="og:url" content="https://techomi-forge.com/services/cloud-cost-audit/">
+  <meta property="og:image" content="https://techomi-forge.com/logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Cloud & Kubernetes Cost Audit",
+    "serviceType": "FinOps cloud cost optimisation audit",
+    "provider": { "@type": "Organization", "name": "Techomi Forge", "url": "https://techomi-forge.com/" },
+    "areaServed": "Europe",
+    "offers": { "@type": "Offer", "price": "4500", "priceCurrency": "EUR" }
+  }
+  </script>
+  <script type="module" crossorigin src="/assets/style-BSkYUZX-.js"></script>
+  <script type="module" crossorigin src="/assets/service-BP6tsOXt.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-BnWD3R9z.css">
+</head>
+
+<body class="bg-sky-950 text-slate-200 selection:bg-cyan-500/30 selection:text-cyan-200">
+  <div class="min-h-screen bg-gradient-to-b from-sky-950 via-sky-950 to-cyan-950">
+
+    <header class="sticky top-0 z-20 backdrop-blur bg-sky-950/80 border-b border-slate-800/60">
+      <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+        <a href="/" class="flex items-center gap-2 font-bold text-white">
+          <img src="/logo.png" alt="" class="h-8 w-auto"> Techomi <span class="text-cyan-400 -ml-1">Forge</span>
+        </a>
+        <nav class="order-3 md:order-none w-full md:w-auto flex gap-5 text-sm text-slate-300 overflow-x-auto">
+          <a href="/services/kubernetes-reliability-audit/" class="hover:text-cyan-300 whitespace-nowrap">Kubernetes Audit</a>
+          <a href="/services/cloud-cost-audit/" class="text-cyan-300 whitespace-nowrap" aria-current="page">Cost Audit</a>
+          <a href="/services/resilience-gameday/" class="hover:text-cyan-300 whitespace-nowrap">Resilience GameDays</a>
+        </nav>
+        <a href="mailto:info@techomi-forge.com?subject=Cloud%20Cost%20Audit%20-%20scoping%20call"
+          class="px-4 py-2 rounded-lg bg-cyan-500 text-sky-950 font-semibold text-sm hover:bg-cyan-400 transition-colors">Book a call</a>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4">
+
+      <!-- Hero -->
+      <section class="pt-14 md:pt-20 pb-12">
+        <p class="text-sm uppercase tracking-widest text-cyan-300 font-semibold">FinOps audit · 1 week · AWS &amp; Kubernetes</p>
+        <h1 class="mt-3 text-4xl md:text-6xl font-bold tracking-tight text-white">Cloud &amp; Kubernetes<br>Cost Audit</h1>
+        <p class="mt-6 max-w-3xl text-lg md:text-xl text-slate-300 font-light leading-relaxed">
+          Cut your AWS and Kubernetes bill <span class="text-white font-normal">without slowing your teams down</span>.
+          In one week I find the waste, size each saving in euros per month, and hand you a ranked plan
+          with the infrastructure-as-code changes to go with it.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="mailto:info@techomi-forge.com?subject=Cloud%20Cost%20Audit%20-%20scoping%20call"
+            class="px-6 py-3 rounded-lg bg-cyan-500 text-sky-950 font-semibold hover:bg-cyan-400 transition-colors">Book a free 30-min scoping call</a>
+          <a href="#scope" class="px-6 py-3 rounded-lg border border-sky-500 hover:bg-sky-500/10 transition-colors">Where the money goes</a>
+        </div>
+        <dl class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-4"><dt class="text-xs uppercase tracking-wider text-slate-400">Duration</dt><dd class="mt-1 text-white font-semibold">1 week (5 days)</dd></div>
+          <div class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-4"><dt class="text-xs uppercase tracking-wider text-slate-400">Price</dt><dd class="mt-1 text-white font-semibold">from €4,500 excl. VAT</dd></div>
+          <div class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-4"><dt class="text-xs uppercase tracking-wider text-slate-400">Best fit</dt><dd class="mt-1 text-white font-semibold">€15k+/month cloud bill</dd></div>
+          <div class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-4"><dt class="text-xs uppercase tracking-wider text-slate-400">Access</dt><dd class="mt-1 text-white font-semibold">Read-only billing &amp; metrics</dd></div>
+        </dl>
+      </section>
+
+      <!-- Signals -->
+      <section class="py-12 border-t border-slate-800/60">
+        <h2 class="text-2xl md:text-3xl font-bold text-white">Sounds familiar?</h2>
+        <ul class="mt-6 grid md:grid-cols-2 gap-3 text-slate-300">
+          <li class="flex gap-3"><span class="text-cyan-400">▸</span>The cloud bill grows faster than your traffic or your revenue.</li>
+          <li class="flex gap-3"><span class="text-cyan-400">▸</span>Nobody can say which team or which service costs what.</li>
+          <li class="flex gap-3"><span class="text-cyan-400">▸</span>Pods request far more CPU than they use, and nodes run half empty.</li>
+          <li class="flex gap-3"><span class="text-cyan-400">▸</span>Savings Plans or Reserved Instances were bought once and never reviewed.</li>
+          <li class="flex gap-3"><span class="text-cyan-400">▸</span>Staging and preview environments run 24/7.</li>
+          <li class="flex gap-3"><span class="text-cyan-400">▸</span>Your board or investors are asking about gross margin.</li>
+        </ul>
+      </section>
+
+      <!-- Scope -->
+      <section id="scope" class="py-12 border-t border-slate-800/60 scroll-mt-24">
+        <h2 class="text-2xl md:text-3xl font-bold text-white">Where I look for savings</h2>
+        <p class="mt-3 text-slate-400 max-w-3xl">Each finding comes with an estimate in €/month, the effort, the risk and who should own it.</p>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Kubernetes rightsizing</h3>
+            <p class="mt-2 text-sm text-slate-400">Requests vs real usage, bin-packing, node utilisation, overprovisioned workloads.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Compute purchasing</h3>
+            <p class="mt-2 text-sm text-slate-400">Savings Plans, Reserved Instances, Spot, Graviton (ARM) migration.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Autoscaling &amp; schedules</h3>
+            <p class="mt-2 text-sm text-slate-400">Karpenter / Cluster Autoscaler tuning, scale-to-zero, non-prod schedules.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Storage &amp; databases</h3>
+            <p class="mt-2 text-sm text-slate-400">EBS and snapshot sprawl, S3 lifecycle, RDS sizing, idle resources.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Network</h3>
+            <p class="mt-2 text-sm text-slate-400">NAT gateways, cross-AZ and egress traffic, load balancer sprawl.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Observability bill</h3>
+            <p class="mt-2 text-sm text-slate-400">Log and metric volumes in Datadog, CloudWatch and friends.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Cost allocation</h3>
+            <p class="mt-2 text-sm text-slate-400">Tagging, per-team and per-service showback, unit costs.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/50 border border-slate-700/50 p-5 hover:border-cyan-500/40 transition-colors">
+            <h3 class="font-semibold text-white">Guardrails</h3>
+            <p class="mt-2 text-sm text-slate-400">Budgets, anomaly alerts and policies so the waste doesn't come back.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Deliverables -->
+      <section class="py-12 border-t border-slate-800/60 grid md:grid-cols-2 gap-10">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-white">What you get</h2>
+          <ul class="mt-6 space-y-4 text-slate-300">
+            <li class="flex gap-3"><span class="text-cyan-400 font-bold">✓</span><span><b class="text-white font-semibold">A savings register</b>: every opportunity with €/month, effort, risk and owner.</span></li>
+            <li class="flex gap-3"><span class="text-cyan-400 font-bold">✓</span><span><b class="text-white font-semibold">Terraform / Helm changes</b> for the top items, ready for review.</span></li>
+            <li class="flex gap-3"><span class="text-cyan-400 font-bold">✓</span><span><b class="text-white font-semibold">Quick wins applied with you</b> during the week, where it is safe and you agree.</span></li>
+            <li class="flex gap-3"><span class="text-cyan-400 font-bold">✓</span><span><b class="text-white font-semibold">A tagging and showback proposal</b>, plus budget and anomaly alerts.</span></li>
+            <li class="flex gap-3"><span class="text-cyan-400 font-bold">✓</span><span><b class="text-white font-semibold">A 60-minute readout</b> for your CTO and CFO.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold text-white">How it works</h2>
+          <ol class="mt-6 space-y-5 border-l border-cyan-500/30 pl-6">
+            <li><p class="text-xs uppercase tracking-wider text-cyan-300">Day 0 · free</p><p class="text-white font-semibold">Scoping call (30 min)</p><p class="text-sm text-slate-400">Bill size, accounts, clusters. I'll tell you upfront if an audit isn't worth it.</p></li>
+            <li><p class="text-xs uppercase tracking-wider text-cyan-300">Day 1</p><p class="text-white font-semibold">Access &amp; data</p><p class="text-sm text-slate-400">Cost and Usage Report or Cost Explorer, cluster metrics, IaC repositories.</p></li>
+            <li><p class="text-xs uppercase tracking-wider text-cyan-300">Days 2–4</p><p class="text-white font-semibold">Analysis &amp; quick wins</p><p class="text-sm text-slate-400">Opportunities sized and ranked; safe fixes applied with your team.</p></li>
+            <li><p class="text-xs uppercase tracking-wider text-cyan-300">Day 5</p><p class="text-white font-semibold">Readout</p><p class="text-sm text-slate-400">Savings register, plan and the code to go with it.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="py-12 border-t border-slate-800/60">
+        <h2 class="text-2xl md:text-3xl font-bold text-white">Pricing</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-4">
+          <div class="rounded-xl bg-slate-800/60 border-2 border-cyan-500/60 p-6">
+            <h3 class="text-lg font-semibold text-white">Cost Audit</h3>
+            <p class="mt-2 text-3xl font-bold text-white">€4,500 <span class="text-sm font-normal text-slate-400">excl. VAT</span></p>
+            <p class="mt-3 text-sm text-slate-300">Up to 5 AWS accounts and 3 Kubernetes clusters. Everything on this page, in one week.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-6">
+            <h3 class="text-lg font-semibold text-white">Larger estates</h3>
+            <p class="mt-2 text-3xl font-bold text-white">On quote</p>
+            <p class="mt-3 text-sm text-slate-300">More accounts, multi-cloud (AWS + GCP), or several business units.</p>
+          </div>
+          <div class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-6">
+            <h3 class="text-lg font-semibold text-white">Savings sprint</h3>
+            <p class="mt-2 text-3xl font-bold text-white">Daily rate</p>
+            <p class="mt-3 text-sm text-slate-300">Optional. I implement the structural items with you: Karpenter, Spot, Graviton, rightsizing automation.</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-slate-400">Fixed fee, never a percentage of savings, so I have no reason to recommend risky cuts.</p>
+      </section>
+
+      <!-- Why me -->
+      <section class="py-12 border-t border-slate-800/60">
+        <h2 class="text-2xl md:text-3xl font-bold text-white">Who does the work</h2>
+        <p class="mt-3 text-slate-300 max-w-3xl">Me, Antoine Choimet: a Staff SRE who treats cost as an engineering problem, not a spreadsheet exercise.</p>
+        <ul class="mt-6 grid md:grid-cols-2 gap-4 text-slate-300">
+          <li class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5"><b class="text-white font-semibold">ManoMano:</b> built a Go + Kyverno tool that rightsizes pod CPU requests and autoscaling automatically, on clusters with more than 1,000 pods. FinOps / GreenOps was one of the SRE team's five pillars.</li>
+          <li class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5"><b class="text-white font-semibold">Steadybit:</b> introduced cost-saving mechanisms on EKS and EC2 for a multi-cloud SaaS (AWS + GCP).</li>
+          <li class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5"><b class="text-white font-semibold">SNCF Connect &amp; Tech:</b> tuned and sized EC2 / ECS consumption for a new AWS product.</li>
+          <li class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5"><b class="text-white font-semibold">Infrastructure as code:</b> expert in Terraform / Terragrunt, so recommendations come as code your team can merge.</li>
+        </ul>
+      </section>
+
+      <!-- FAQ -->
+      <section class="py-12 border-t border-slate-800/60">
+        <h2 class="text-2xl md:text-3xl font-bold text-white">FAQ</h2>
+        <div class="mt-6 space-y-3">
+          <details class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5">
+            <summary class="cursor-pointer font-semibold text-white">What access do you need?</summary>
+            <p class="mt-3 text-slate-300">Read-only: billing (Cost Explorer or the Cost and Usage Report), CloudWatch / Prometheus metrics, and read access to your IaC repositories.</p>
+          </details>
+          <details class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5">
+            <summary class="cursor-pointer font-semibold text-white">What if our bill is small?</summary>
+            <p class="mt-3 text-slate-300">Under roughly €15k per month the audit rarely pays for itself quickly. The scoping call is free, and I'll say so if that's your case.</p>
+          </details>
+          <details class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5">
+            <summary class="cursor-pointer font-semibold text-white">Will cutting costs hurt reliability?</summary>
+            <p class="mt-3 text-slate-300">Every item is rated for risk. I'm an SRE first: savings that put production at risk are flagged as such, not hidden in the total.</p>
+          </details>
+          <details class="rounded-xl bg-slate-800/40 border border-slate-700/50 p-5">
+            <summary class="cursor-pointer font-semibold text-white">Do you work with GCP?</summary>
+            <p class="mt-3 text-slate-300">Yes, AWS is the main focus but GCP and GKE are covered in a multi-cloud scope.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="py-16 border-t border-slate-800/60 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-white">Stop paying for idle capacity.</h2>
+        <p class="mt-4 text-slate-300">30 minutes to see if there's enough waste to make an audit worth it.</p>
+        <a href="mailto:info@techomi-forge.com?subject=Cloud%20Cost%20Audit%20-%20scoping%20call"
+          class="mt-8 inline-block px-8 py-4 rounded-lg bg-cyan-500 text-sky-950 font-semibold hover:bg-cyan-400 transition-colors">Book a free scoping call</a>
+        <p class="mt-6 text-sm text-slate-400">Also: <a href="/services/kubernetes-reliability-audit/" class="text-cyan-300 hover:underline">Kubernetes &amp; EKS Reliability Audit</a> · <a href="/services/resilience-gameday/" class="text-cyan-300 hover:underline">Resilience GameDays</a></p>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-800/60">
+      <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col md:flex-row gap-4 justify-between text-sm text-slate-400">
+        <p>© <span id="year">2026</span> Techomi Forge · Nantes, France · Remote across Europe</p>
+        <div class="flex gap-5">
+          <a href="https://www.linkedin.com/in/antoine-choimet/" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300">LinkedIn</a>
+          <a href="https://www.malt.fr/profile/antoinechoimet" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300">Malt</a>
+          <a href="mailto:info@techomi-forge.com" class="hover:text-cyan-300">info@techomi-forge.com</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

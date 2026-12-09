@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://techomi-forge.com/sitemap.xml
