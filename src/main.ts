@@ -5,8 +5,14 @@ import {
   siIstio,
   siTerraform,
   siGo,
-  siClaude
+  siClaude,
+  siHelm,
+  siDocker,
+  siDatadog
 } from 'simple-icons/icons';
+
+// Chaos engineering has no brand icon: a lightning bolt, as in the logo
+const siChaos = { path: "M13 2L3 14h9l-1 8 10-12h-9l1-8z" };
 
 // Manual AWS Icon (missing from simple-icons export)
 const siAmazonwebservices = {
@@ -33,9 +39,13 @@ const skills = [
   { name: "AWS", icon: siAmazonwebservices, color: "#FF9900", detail: "Certified Architect Associate" },
   { name: "GCP", icon: siGooglecloud, color: "#4285F4" },
   { name: "Kubernetes", icon: siKubernetes, color: "#326CE5", detail: "EKS, GKE" },
+  { name: "Helm", icon: siHelm, color: "#60A5FA" },
   { name: "Istio", icon: siIstio, color: "#466BB0" },
   { name: "Terraform", icon: siTerraform, color: "#7B42BC", detail: "Terraform / Terragrunt" },
+  { name: "Docker", icon: siDocker, color: "#2496ED" },
   { name: "Golang", icon: siGo, color: "#00ADD8" },
+  { name: "Datadog", icon: siDatadog, color: "#8A4FD8", detail: "Monitors, observability" },
+  { name: "Chaos Eng.", icon: siChaos, color: "#22D3EE", detail: "Steadybit, GameDays" },
   { name: "Claude Code", icon: siClaude, color: "#D97757", detail: "Daily, parallel agents" },
 ];
 
